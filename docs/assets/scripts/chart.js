@@ -900,7 +900,7 @@ class Question9_Tenure extends BaseChart {
 
     this.option = structuredClone(BaseChart.defaultOption);
 
-    const data = [3, 6, 12, 13, 30, 17, 10, 13, 37, 15, 11, 12, 3];
+    const data = [3, 6, 12, 13, 30, 17, 10, 13, 37, 15, 11, 12, 3, 7];
     const total = data.reduce((a, b) => a + b, 0);
 
     const label = [
@@ -917,6 +917,7 @@ class Question9_Tenure extends BaseChart {
       "More than seven years",
       "More than eight years",
       "More than nine years",
+      "More than ten years",
     ];
 
     this.option.title = {
