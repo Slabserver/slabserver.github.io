@@ -74,8 +74,15 @@ def capture(p, scheme, out_path):
         scheme,
     )
     page.mouse.move(0, VIEWPORT["height"] - 1)
-    page.wait_for_load_state("networkidle", timeout=15_000)
-    page.wait_for_timeout(1_500)  # let avatars and label emoji finish rendering
+    # GitHub polls for live updates, so the page never reaches "networkidle";
+    # wait for avatars and label emoji to finish loading instead
+    try:
+        page.wait_for_function(
+            "[...document.images].every(img => img.complete)", timeout=15_000
+        )
+    except PlaywrightTimeoutError:
+        print("Some images didn't finish loading; capturing anyway", file=sys.stderr)
+    page.wait_for_timeout(1_000)
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
     page.screenshot(path=out_path, animations="disabled", caret="hide")
