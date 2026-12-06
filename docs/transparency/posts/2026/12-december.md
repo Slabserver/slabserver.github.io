@@ -30,7 +30,7 @@ Dedicated Hetzner Server Cost [^2] | -$129.18
 
 ### State of the Slab
 
-**Current staff tasks being tracked as of 1st November 2026:** [^4] [^5]
+**Current staff tasks being tracked as of 6th December 2026:** [^4] [^5]
 
 ![State of the Slab December 2026](../../../assets/images/kanban/2026/December-light.png#only-light "State of the Slab December 2026")
 ![State of the Slab December 2026](../../../assets/images/kanban/2026/December-dark.png#only-dark "State of the Slab December 2026")
