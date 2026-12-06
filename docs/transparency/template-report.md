@@ -32,8 +32,8 @@ Dedicated Hetzner Server Cost [^2] | -$
 
 **Current staff tasks being tracked as of 1st January 2027:** [^4] [^5]
 
-![State of the Slab January 2027](./../../../assets/images/kanban/2027/January.png "State of the Slab January 2027")
-
+![State of the Slab January 2027](../../../assets/images/kanban/2027/January-light.png#only-light "State of the Slab January 2027")
+![State of the Slab January 2027](../../../assets/images/kanban/2027/January-dark.png#only-dark "State of the Slab January 2027")
 **Here's a recap of the staff team actions throughout the last month:**
 
 - Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 

@@ -1,5 +1,5 @@
 ---
-date: 2026-12-01
+date: 2026-12-06
 authors: [DaUltraMarine]
 description: >
   Our monthly Transparency Reports, containing our monthly donations and summarising the progress our staff team has made recently.
