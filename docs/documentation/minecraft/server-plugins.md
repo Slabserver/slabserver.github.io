@@ -16,13 +16,15 @@ tags:
 | Plugin | Description |
 | - | - |
 | :material-sword: [AFKSleep](https://github.com/chrissamael/AfkSleep) :material-account-edit-outline:{.staff} | Adds multiplayer sleep, AFK/Idle states and `!playerlist` Discord command |
+| :material-sword: [AlphaCommand](https://github.com/Slabserver/AlphaCommand) :material-account-edit-outline:{.staff} | Adds a `/alpha` command to play "[Alpha](https://minecraft.wiki/w/Alpha_(song))" by C418 |
 | :material-brush: [AxiomPaperPlugin](https://github.com/Moulberry/AxiomPaperPlugin) | Adds serverside support for Axiom |
 | :material-sword: [Bouncer](https://github.com/Slabserver/bouncer) :material-account-edit-outline:{.staff} | Handles Resource World infrastructure (Proxy level) and network whitelist |
 | :material-sword: [BungeePlayerList](https://www.spigotmc.org/resources/bungeeplayerlist.74636/) | Enables the on-hover playerlist in the server select menu for the Proxy network |
-| :material-sword: [Buster](https://github.com/Slabserver/Buster) :material-account-edit-outline:{.staff} | Adds dynamic scaling of view and simulation distance and mob caps |
+| :material-sword: [Buster](https://github.com/Slabserver/Buster) :material-account-edit-outline:{.staff} | Adds on-the-fly scaling of view and simulation distance |
 | :material-sword:[Chunky](https://www.spigotmc.org/resources/chunky.81534/) :material-account-edit-outline:{.staff} | Pre-generates chunks, primarily used for the Resource World resets |
 | :material-tools: [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) | Synchronises Minecraft's ingame chat to and from our Discord channels |
 | :material-sword: [DragonCandle](https://github.com/Slabserver/DragonCandle) :material-account-edit-outline:{.staff} | _Explore... Descend... Discover..._ |
+| :material-sword: DynamicCaps :material-account-edit-outline:{.staff} | Adjusts the monster cap dynamically based on server performance |
 | :material-brush: [F3F4Perms](https://github.com/Lumine1909/F3F4Perms) | Enables gamemode switching via `F3 + N`  and `F3 + F4` on the Creative server
 | :material-sword: Fireworks :material-account-edit-outline:{.staff} | Adds firework recipes to the crafting recipe book |
 | :material-sword: [Gatekeeper](https://github.com/Slabserver/Gatekeeper) :material-account-edit-outline:{.staff} | Handles Resource World infrastructure (Paper level) |
